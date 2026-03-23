@@ -1,0 +1,22 @@
+{
+  "w": "LS_UP",
+  "s": "LS_DOWN",
+  "a": "LS_LEFT",
+  "d": "LS_RIGHT",
+  "mouse_left": "B",
+  "mouse_right": "X",
+  "r": "DL",
+  "q": "Y",
+  "f": "X",
+  "g": "DR",
+  "e": "DU",
+  "left shift": "DD",
+  "v": "L3",
+  "1": "LB",
+  "2": "LT",
+  "3": "RT",
+  "4": "RB",
+  "space": "A",
+  "tab": "BACK",
+  "escape": "START"
+}

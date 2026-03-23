@@ -1,0 +1,6 @@
+{
+  "mouse_sensitivity": 3.0,
+  "mouse_deadzone": 2,
+  "mouse_decay": 0.85,
+  "poll_rate_ms": 8
+}
